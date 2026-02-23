@@ -1,41 +1,66 @@
-# 👋 Hi there, I'm Bhanu!
+<div align="center">
 
-Welcome to my GitHub profile! Here you'll find a showcase of my work, projects, and passion for technology. I love building, learning, and sharing knowledge with the community.
+```
+╔══════════════════════════════════════════════════════════╗
+║                                                          ║
+║   bhanuchandar pinninti                                  ║
+║   backend engineer · api architect · systems thinker    ║
+║                                                          ║
+╚══════════════════════════════════════════════════════════╝
+```
 
----
-
-## 🚀 About Me
-
-- 🌱 Always learning and exploring new technologies
-- 💻 Passionate about coding, open source, and creative problem solving
-- 🤝 Open to collaboration on exciting projects
-
----
-
-## 🛠️ Top Skills
-
-- Programming Languages: TypeScript, JavaScript, Python, Go, SQL, HTML/CSS
-- Frameworks/Tools: Express.js, Hono.js, Drizzle ORM
-- Other Skills: Git, Linux
+</div>
 
 ---
 
-
-## 🌟 Featured Projects
-
-<!-- List a few highlighted projects -->
-- [Project Name](project-link) – Brief description of what makes this project special
-- [Project Name](project-link) – Brief description
-
----
-
-## 📫 Connect with Me
-
-<!-- Social media, blog, website links, or preferred contact means -->
-- LinkedIn: [Your LinkedIn](#)
-- Twitter: [@yourhandle](#)
-- Personal Website: [yourwebsite.com](#)
+```ts
+const bhanu = {
+  runtime:      ["Node.js", "Bun"],
+  languages:    ["TypeScript", "JavaScript", "Python", "SQL"],
+  databases:    ["PostgreSQL", "MongoDB", "Redis", "MySQL"],
+  cloud:        ["AWS EC2", "AWS S3", "Docker", "Linux"],
+  frameworks:   ["Express.js", "Hono.js", "Flask"],
+  orm:          ["Drizzle ORM"],
+  interests:    ["API design", "workflow engines", "distributed systems"],
+  currentFocus: "building reliable, scalable backends that don't wake you up at 3am",
+};
+```
 
 ---
 
-Let's build something amazing together! ✨
+<div align="center">
+
+**what i build**
+
+`REST APIs` &nbsp;·&nbsp; `workflow engines` &nbsp;·&nbsp; `auth systems` &nbsp;·&nbsp; `SaaS backends`
+
+</div>
+
+---
+
+**selected work**
+
+```
+▸ MailMesh          — multi-provider email API with routing engine + retry queue
+▸ E-Signature API   — document lifecycle platform with RBAC + parallel approvals
+▸ Farm Assistant    — ML-integrated backend for crop intelligence
+```
+
+---
+
+**by the numbers**
+
+```
+200+  DSA problems solved
+ 8.34 CGPA · B.Tech CSE · RGUKT
+```
+
+---
+
+<div align="center">
+
+[`linkedin`](https://linkedin.com/in/bhanuchandar-p) &nbsp;·&nbsp; [`github`](https://github.com/codewith-bhanu) &nbsp;·&nbsp; [`email`](mailto:bhanuchandar668@gmail.com)
+
+<sub>andhra pradesh, india · open to opportunities</sub>
+
+</div>
