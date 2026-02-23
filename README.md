@@ -20,13 +20,6 @@ Welcome to my GitHub profile! Here you'll find a showcase of my work, projects, 
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=codewith-bhanu&show_icons=true&theme=radical" alt="Bhanu's GitHub stats" />
-</p>
-
----
 
 ## 🌟 Featured Projects
 
