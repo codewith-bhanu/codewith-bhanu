@@ -3,8 +3,8 @@
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║   bhanuchandar pinninti                                  ║
-║   backend engineer · api architect · systems thinker    ║
+║   BHANUCHANDAR PINNINTI                                  ║
+║   Backend Engineer · API Architect · Systems Thinker    ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
@@ -30,7 +30,7 @@ const bhanu = {
 
 <div align="center">
 
-**what i build**
+**What I build**
 
 `REST APIs` &nbsp;·&nbsp; `workflow engines` &nbsp;·&nbsp; `auth systems` &nbsp;·&nbsp; `SaaS backends`
 
@@ -38,7 +38,7 @@ const bhanu = {
 
 ---
 
-**selected work**
+**Selected work**
 
 ```
 ▸ MailMesh          — multi-provider email API with routing engine + retry queue
